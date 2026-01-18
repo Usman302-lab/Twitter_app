@@ -1,0 +1,16 @@
+.tweet-wrapper{
+    border: 1px solid #e1e8ed;
+    padding: 1rem;
+    margin-bottom: 10px;
+    border-radius: 10px;
+
+}
+.likes{
+    color: #657786;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+.content{
+    font-size: 1.1rem;
+    margin-top: 5px;
+}

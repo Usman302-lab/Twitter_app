@@ -1,8 +1,9 @@
 import { useState } from "react";
+import "../css/AddTweet.css";
 const AddTweet = ({ onAddTweet }) => {
   const [text, setText] = useState("");
   return (
-    <>
+    <div className="add-tweet-wrapper">
       <input
         type="text"
         placeholder="What's happening?"
@@ -19,7 +20,7 @@ const AddTweet = ({ onAddTweet }) => {
       >
         Tweet
       </button>
-    </>
+    </div>
   );
 };
 

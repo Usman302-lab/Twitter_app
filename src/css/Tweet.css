@@ -14,3 +14,13 @@
     font-size: 1.1rem;
     margin-top: 5px;
 }
+.like-createdAt-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.createdAt{
+    color: #657786;
+    font-size: 0.8rem;
+}

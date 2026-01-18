@@ -20,11 +20,17 @@ const Twitter = () => {
     };
     setTweets([...tweets, newTweet]);
   };
+  const handleEditTweet = (id, updatedContent) => {
+    const updatedTweets = tweets.map(tweet => 
+      tweet.id === id ? { ...tweet, content: updatedContent } : tweet
+    );
+    setTweets(updatedTweets);
+  }
 
   return (
     <>
       <AddTweet onAddTweet={handleAddTweet} />
-      <TweetList tweets={tweets} />
+      <TweetList tweets={tweets} onEditTweet={handleEditTweet} />
     </>
   );
 };

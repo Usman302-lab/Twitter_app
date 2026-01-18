@@ -3,6 +3,7 @@
     padding: 1rem;
     margin-bottom: 10px;
     border-radius: 10px;
+    max-width: 600px;
 
 }
 .likes{
@@ -23,4 +24,31 @@
 .createdAt{
     color: #657786;
     font-size: 0.8rem;
+}
+.edit-tweet-input{
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #e1e8ed;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.edit-tweet-button:hover{
+    background-color: #0d8ddb;
+}
+.tweet-actions{
+    margin-top: 10px;
+}
+.edit-button, .like-button, .delete-button{
+    background-color: #e1e8ed;
+    color: #14171a;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+.edit-button:hover, .like-button:hover, .delete-button:hover{
+    background-color: #cfd9de;
 }

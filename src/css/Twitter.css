@@ -1,0 +1,50 @@
+.tweets-sort{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.tweets-sort button{
+    background-color: #1da1f2;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.tweets-sort button:hover{
+    background-color: #0d8ddb;
+}
+.tweets-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.no-tweets{
+    text-align: center;
+    color: #657786;
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+.twitter-actions{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.twitter-actions button{
+    background-color: #1da1f2;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 0 10px;
+}
+.twitter-actions button:hover{
+    background-color: #0d8ddb;
+}
